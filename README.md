@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">- 🎯 Web developer<br>- 💻 Studying Computer Science<br>- 🌱 Learning Docker, React and more about Spring</p>
+<p align="left">- 🎯 Web developer<br>- 💻 Studying Computer Science<br>- 🌱 Learning React and Node.js</p>
 
 ###
 
