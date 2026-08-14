@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">- 🎯 Web developer<br>- 💻 Studying Computer Science<br>- 🌱 Learning React and Node.js</p>
+<p align="left">- 🎯 Software Developer<br>- 💻 Studying Computer Science<br>- 🌱 Learning React and C#</p>
 
 ###
 
